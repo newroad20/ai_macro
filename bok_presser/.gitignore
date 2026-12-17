@@ -1,0 +1,26 @@
+# 시세 데이터: 데이터 제공처 라이선스 때문에 올리지 않음
+KTB.csv
+*.csv
+
+# 기자회견 발언 원문: 저작권 확인 전까지 올리지 않음 (안내 파일만 공개)
+transcripts/*.txt
+
+# 실행 결과 (시세가 들어 있음). 요약 표만 README 에 옮겨 적을 것
+bok_presser_results.csv
+
+# 비밀값
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
